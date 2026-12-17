@@ -2,7 +2,7 @@
 
 Bitcoin & Lightning developer from Venezuela · Rust · TypeScript · React · Next.js
 
-**Developer at [Librería de Satoshi](https://github.com/LibreriadeSatoshi)** (2026 – present): building open-source Bitcoin and Lightning tools and education.
+**Developer at [ISMOS](https://github.com/ismos-xyz)** (2026 – present): building open-source Bitcoin and Lightning tools and education.
 
 - Building Bitcoin protocol tools in Rust: P2P networking, message serialization, BIPs and transaction parsing
 - Contributing to open-source Lightning wallets with Next.js and TypeScript
